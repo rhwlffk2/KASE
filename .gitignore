@@ -1,0 +1,11 @@
+/build/
+/private/
+*.wav
+*.m4a
+*.mp3
+*.bin
+*.apk
+*.csv
+*.log
+.env*
+.DS_Store
